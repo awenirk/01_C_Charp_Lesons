@@ -6,6 +6,7 @@ namespace _01_01_Intro
 	{
 		static void Main(string[] args)
 		{
+			/*
 			Console.WriteLine("Hello, World!");
 			Console.WriteLine("Hello, World!");
 			Console.Write("\tHello, World!\n");
@@ -27,14 +28,20 @@ namespace _01_01_Intro
 			DateTime now = DateTime.Now;
 			Console.WriteLine(now);
 
-			/*
-			for (int i = 0; i < 10; i++) {
-				System.Console.Clear();
-				Console.WriteLine(now);
-				Console.Write("Enter to continue...");
-				Console.ReadLine();
-			}
-			*/
+			
+			//for (int i = 0; i < 10; i++) {
+			//	System.Console.Clear();
+			//	Console.WriteLine(now);
+			//	Console.Write("Enter to continue...");
+			//	Console.ReadLine();
+			//}
+			//for (int i = 0; i < 10; i++) {
+			//	System.Console.Clear();
+			//	now = DateTime.Now;
+			//	Console.WriteLine(now);
+			//	Console.Write("Enter to continue...");
+			//	Console.ReadLine();
+			//}
 
 			Console.WriteLine(now.ToShortDateString());	
 			Console.WriteLine(now.ToLongDateString());	
@@ -69,7 +76,7 @@ namespace _01_01_Intro
 
 			int a = 5; //stac
 			//Nullable<int>b = null;
-			int? b = null;
+			// int? b = null;
 			//int c = null
 			int? digit = null;
 			int? k = null;
@@ -114,13 +121,11 @@ namespace _01_01_Intro
 			do {
 
 			} while (true);
-			//switch (switch_on) {
-			//	default: break;
-			//}
+			// switch (switch_on) {
+			// 	default: break;
+			// }
 
-
-			
-
+			*/
 		}
 	}
 }
