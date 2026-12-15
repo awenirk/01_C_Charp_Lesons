@@ -20,6 +20,7 @@ StringBuilder builder = new StringBuilder();
 Console.WriteLine($"Size: {builder.Length}");
 Console.WriteLine($"Capacity: {builder.Capacity}");
 
+
 builder.Append("Hello");
 builder.Append("Hello");
 builder.Append("Hello");

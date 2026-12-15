@@ -5,4 +5,5 @@
   <Project Path="02_02_HomeWork/02_02_HomeWork.csproj" Id="3bfe179b-35c5-4f42-9cdc-6ac98df34d50" />
   <Project Path="03_01_String/03_01_String.csproj" Id="1c170638-4122-465d-8944-1d9467a9c745" />
   <Project Path="03_02_StringBuilder/03_02_StringBuilder.csproj" Id="f9582229-e4c3-46d9-bd71-a5bc08935cc0" />
+  <Project Path="03_03_HomeWork/03_03_HomeWork.csproj" Id="b47e83e4-d73d-4372-8ed4-bf3c25c8e3d0" />
 </Solution>
