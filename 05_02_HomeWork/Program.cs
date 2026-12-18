@@ -1,15 +1,10 @@
 ﻿namespace _05_02_HomeWork {
 	class Worker {
-		string name;
-		string Name { get; set; }
-		string pib;
-		string Pib { get; set; }
-		int age;
-		int Age { get; set; }
-		int salary;
-		int Salary { get; set; }
-		DateTime date;
-		DateTime Date { get; set; }
+		public string Name { get; set; }
+		public string Pib { get; set; }
+		public int Age { get; set; }
+		public int Salary { get; set; }
+		public string Date { get; set; }
 
 
 
@@ -49,7 +44,19 @@
 		static Worker EnterWorker() {
 			Worker temp = new Worker();
 			Console.Write("Enter name: ");
-			temp.
+			temp.Name = Console.ReadLine();
+			Console.Write("Enter Pib: ");
+			temp.Pib = Console.ReadLine();
+			Console.Write("Enter Age: ");
+			temp.Pib = int.Parse(Console.ReadLine()!);
+			Console.Write("Enter Salary: ");
+			temp.Pib = int.Parse(Console.ReadLine()!);
+			Console.Write("Enter Date: ");
+			temp.Pib = Console.ReadLine();
+
+
+
+
 			return temp;
 		}
 
